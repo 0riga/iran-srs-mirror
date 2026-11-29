@@ -11,7 +11,7 @@ permissions:
 env:
   SRC: Chocolate4U/Iran-sing-box-rules
   BRANCH: rule-set
-  FILES: "geosite-bluearchive.srs geosite-bluearchive@cn.srs geosite-nexon.srs geosite-xai.srs geosite-perplexity.srs geosite-openai.srs geosite-openai@ads.srs geosite-openai@telemetry.srs"
+  FILES: "geosite-bluearchive.srs geosite-bluearchive@cn.srs geosite-nexon.srs geosite-xai.srs geosite-perplexity.srs geosite-openai.srs geosite-openai@ads.srs geosite-openai@telemetry.srs geosite-spotify.srs"
   SING_BOX_VERSION: 1.11.0
 
 jobs:
